@@ -39,7 +39,9 @@ jobs:
       run: |
         sudo apt-get update
         sudo apt-get upgrade
-        sudo apt-get install -y make gcc g++ unzip git bc python device-tree-compiler mtd-utils
+        sudo apt-get install -y make gcc g++ bzip2 cpio python3 unzip rsync wget \
+          ncurses-dev file bc git build-essential patch diffutils findutils \
+          libtool autoconf automake bison flex
 
     - name: Bulid
       run: |
